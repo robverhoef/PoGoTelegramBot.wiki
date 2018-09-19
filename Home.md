@@ -1,6 +1,6 @@
 # Welcome to the PoGoTelegramBot wiki!
 ## Running the bot with systemd
-Running your bot as a system service appears to be more solid then running it with a javascript solution like foreverjs  
+Running your bot as a system service appears to be more solid then running it with a javascript solution like foreverjs.  
 To run this bot as a system service, using systemctl on Linux, you will have to create a service file.   
 It might look like this:
 
@@ -38,7 +38,7 @@ Environment=GROUP_ID={your_telegram_supergroup_ID}
 WantedBy=multi-user.target
 ```
 
-Save this file in /etc/systemd/system as -for example- mybot.service  
+Save this file in /etc/systemd/system as -for example- mybot.service.  
 After editing this file you should always run 
 > sudo systemctl daemon-reload
 
