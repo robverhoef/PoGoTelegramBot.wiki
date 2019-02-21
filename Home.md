@@ -31,6 +31,7 @@ Environment=PORT={your_port_number}
 Environment=TZ={your_timezone. I.e. 'Europe/Amsterdam'}
 Environment=BOT_TOKEN={your_telegram_bot_token}
 Environment=BOT_URL={your_secret_bot_url}
+Environment=BOT_USERNAME={username_of_your_bot}
 Environment=BOT_PATH=/
 Environment=GROUP_ID={your_telegram_supergroup_ID}
 
